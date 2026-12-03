@@ -1,0 +1,10 @@
+flowchart LR
+  Browser[Visitor browser] --> HTML[index.html]
+  HTML --> Header[Header and language selector]
+  HTML --> Sections[Semantic content sections]
+  HTML --> Styles[Inline CSS and responsive rules]
+  HTML --> Script[Translation and interaction script]
+  Script --> Locale[Four in-memory locale dictionaries]
+  Script --> Storage[localStorage: selected language]
+  Sections --> Images[assets portrait and school photo]
+  Header --> GitHub[External GitHub profile]
